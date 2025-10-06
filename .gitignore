@@ -1,0 +1,23 @@
+.DS_Store
+*.zip
+
+# Terraform local state
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*.override.tf
+*.override.tf.json
+
+# Terraform working dirs
+.terraform/
+**/.terraform/
+
+# Ignore provider binaries and caches but keep lock files
+**/.terraform/providers/
+**/.terraform/modules/**/.git
+
+# Kubeconfig backups
+*kubeconfig*
